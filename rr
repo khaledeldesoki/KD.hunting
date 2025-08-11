@@ -1,0 +1,10 @@
+ sudo apt update
+sudo apt install assetfinder
+sudo apt install sqlmap
+git clone https://github.com/projectdiscovery/subfinder.git; cd subfinder/cmd/subfinder; go build;sudo mv subfinder /usr/local/bin/
+
+
+git clone https://github.com/GerbenJavado/LinkFinder.git
+
+git clone https://github.com/projectdiscovery/httpx.git; cd httpx/cmd/httpx; go build; mv httpx /usr/local/bin/; httpx -h
+sudo apt install ncat
